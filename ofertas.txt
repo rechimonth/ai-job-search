@@ -1,0 +1,70 @@
+### Ofertas de Trabajo en Buenos Aires
+
+---
+**Puesto:** Administrativo/a Contable
+**Empresa:** Consultora Financiera S.R.L.
+**Requisitos:**
+- Experiencia mínima de 2 años en puestos administrativos contables.
+- Conocimiento de sistemas de gestión (ej. SAP, Tango, Bejerman).
+- Manejo avanzado de Microsoft Excel.
+- Estudiante o graduado de Ciencias Económicas (Contador Público, Administración).
+- Proactivo, organizado y con capacidad de trabajo en equipo.
+**Salario estimado:** $700.000 - $900.000 (neto mensual)
+---
+
+**Puesto:** Desarrollador/a Web Full Stack (Junior/Semi-Senior)
+**Empresa:** Tech Solutions Argentina
+**Requisitos:**
+- Experiencia con frameworks frontend (React, Angular o Vue.js).
+- Sólidos conocimientos de Node.js y Express.
+- Experiencia con bases de datos relacionales (SQL) y no relacionales (MongoDB, DynamoDB).
+- Git y control de versiones.
+- Capacidad para trabajar en un entorno ágil.
+- Inglés intermedio (lectura técnica).
+**Salario estimado:** $850.000 - $1.200.000 (neto mensual, según experiencia)
+---
+
+**Puesto:** Analista de Logística y Comercio Exterior
+**Empresa:** Importadora Global S.A.
+**Requisitos:**
+- Experiencia de 3 años en operaciones de logística y/o comercio exterior.
+- Conocimiento de normativa aduanera y procesos de importación/exportación.
+- Manejo de documentación de comercio exterior (BL, AWB, facturas proforma).
+- Habilidad para negociar con proveedores y transportistas.
+- Excelente manejo de herramientas de Office.
+- Inglés avanzado (excluyente).
+**Salario estimado:** $950.000 - $1.300.000 (neto mensual)
+---
+
+**Puesto:** Asistente Administrativo/a de Ventas
+**Empresa:** Distribuidora Mayorista SAS
+**Requisitos:**
+- Experiencia previa en tareas administrativas, preferentemente en ventas.
+- Manejo de paquete Office, especialmente Excel.
+- Habilidades de comunicación y atención al cliente.
+- Resolución de problemas y capacidad multitarea.
+- Orientación a resultados.
+**Salario estimado:** $650.000 - $800.000 (neto mensual)
+---
+
+**Puesto:** Desarrollador/a Frontend React
+**Empresa:** Startup Innovadora
+**Requisitos:**
+- 2+ años de experiencia con React.js y su ecosistema (Redux, Context API).
+- Sólidos conocimientos de HTML5, CSS3 y JavaScript moderno (ES6+).
+- Experiencia con herramientas de construcción como Webpack y Babel.
+- Diseño responsivo y buenas prácticas de UX/UI.
+- Portafolio de proyectos (excluyente).
+**Salario estimado:** $900.000 - $1.150.000 (neto mensual)
+---
+
+**Puesto:** Coordinador/a de Depósito y Distribución
+**Empresa:** Logística Eficiente SRL
+**Requisitos:**
+- Experiencia comprobable en gestión de depósitos y flotas de transporte.
+- Conocimiento de software de gestión de almacenes (WMS).
+- Liderazgo y habilidades para la gestión de equipos.
+- Optimización de rutas y procesos de despacho.
+- Título terciario o universitario en Logística o afines.
+**Salario estimado:** $1.000.000 - $1.400.000 (neto mensual)
+---
