@@ -1,10 +1,10 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for Hugo Nicolas Jonathan Rechimont
 
 <!-- SETUP: This file is populated by running /setup -->
 <!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Hugo Nicolas Jonathan Rechimont, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -16,40 +16,72 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 <!-- This section is auto-populated by /setup. You can also fill it in manually. -->
 
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** Hugo Nicolas Jonathan Rechimont
+- **Location:** Villa Domínico, Argentina (Buenos Aires, Capital Federal y GBA)
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
+  | Español | Nativo |
+  | Inglés | Avanzado |
+  | Japonés | Muy Básico |
   <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
   working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
   undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
   lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
   04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+- **CV language:** Español <!-- English unless your market expects otherwise; /setup asks -->
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Sin empleo
+- **LinkedIn headline:** "Profesional Administrativo/a con Experiencia en Operaciones y Gestión"
 
 ### Education
 <!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **Posgrado en Full Stack Developer** (Febrero 2026-Septiembre 2026) - Soy Henry
+  - Topics: Desarrollo web, frontend, backend, bases de datos.
+- **Licenciatura en Comercio Exterior** (Marzo 2019-Diciembre 2023) - Isdecat
+  - Topics: Negocios internacionales, logística, aduanas.
+- **Cajero Bancarrio** (Febrero 2018-Febrero 2019) - CEA
+  - Topics: Operaciones bancarias, atención al cliente, gestión de efectivo.
+- **Tecnico Informatico especializado en Robotica** (Enero 2004-Diciembre 2007) - Tecnica N' 7
+  - Topics: Informática, robótica, programación.
+- **Primaria** (Febrero 1996-Diciembre 2003) - Colegio San Vicente de Paul
 
 ### Professional Experience
 <!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Public Area Attendant** (Marzo 2025 - Febrero 2026) - **Royal Caribbean Cruises**
+  - Supervisión de estándares de limpieza, seguridad y coordinación entre departamentos en entornos de alta demanda.
+- **Housekeeping Supervisor** (Febrero 2024 - Febrero 2025) - **Hotel Carson**
+  - Control de calidad en habitaciones, gestión de inventarios, coordinación con mantenimiento y atención de requerimientos VIP.
+- **Supervisor administrativo** (Diciembre 2023 - Febrero 2024) - **halperin**
+  - Gestión de facturación de clientes y proveedores, asegurando precisión y puntualidad en el proceso.
+  - Emisión de órdenes de pago y control de stock para mantener un flujo eficiente de operaciones.
+  - Interpretación y manejo de correos electrónicos relacionados con órdenes de compra y otras solicitudes.
+  - Desarrollo de tareas administrativas generales para mantener el funcionamiento fluido de la empresa.
+  - Realización periódica de conciliaciones bancarias para garantizar la precisión financiera.
+- **Cordinador de operaciones** (Mayo 2021 - Julio 2021) - **Juegos Olímpicos Tokyo 2020**
+  - Manejo del proceso de abastecimiento, alistamiento, despacho y logística de equipos audiovisuales para el equipo italiano para sus conferencias de prensa.
+- **Accounts Payable Specialist** (Enero 2021 - Diciembre 2022) - **SMBC - Sumitomo Mitsui Banking Corporation**
+  - Home Office. Responsable de responder inquietudes, preguntas, reclamos o solicitudes de clientes en persona, vía telefónica, por correo electrónico o mediante chat en vivo.
+- **Concierge / Room Checker / Front Desk Supervisor** (Enero 2019 - Enero 2021) - **Marriott International**
+  - Tareas administrativas en general; control de salidas de seguridad y elementos de emergencia, administración de servicios de lavandería y limpieza.
+  - Proporcionar información importante sobre el alojamiento a huéspedes; realizar registro, cerrar reservas; ejecutar cancelaciones; resolver tareas pendientes de huéspedes; solicitar comentarios; y responder e-mails.
+- **Project manager** (Diciembre 2011 - Enero 2012) - **Only Man S.R.L** (Part-Time)
+  - Planifica, ejecuta y finaliza proyectos para garantizar que se cumplan los objetivos de la empresa dentro del plazo y el presupuesto establecido.
+- **Supervisor de producción** (Enero 2010 - Noviembre 2019) - **Fonseca**
+  - Control de calidad y aspecto general.
+  - Planificación, programación y logística de embarques para exportación.
+  - Confección de romaneos y remitos de embarque para exportación.
+  - Diseño de programas de mejoras de producción.
+  - Administración de datos de la línea de trabajo.
+  - Supervisión de los procesos previos al producto terminado.
+  - Orden y limpieza del puesto de trabajo.
+  - Producción de equipos bajo normas estándar de calidad, cumpliendo la programación establecida por la Compañía Embalaje M.
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** React, Node.js, Javascript, SQL, DynamoDB, Microsoft Office Suite (Excel, Word, PowerPoint, Outlook, Access), SAP, HTML, CSS
+- **Secondary:** Adobe Illustrator, Edición de Video, Keynote, Windows, Oracle, Amadeus, Sabre, Tableau, Wordpress
+- **Domain:** Gestión de costes, Análisis financiero, Facturación, Gestión de inventarios, Gestión de personal, Creación de equipos, Desarrollo de negocio, Desarrollo de producto.
+- **Software:** Microsoft Office Suite, SAP, Oracle, Amadeus, Sabre, Tableau, Wordpress, Adobe Illustrator, Keynote, Windows, DynamoDB
 
 ### Certifications
 <!-- List relevant certifications with dates -->
@@ -65,27 +97,28 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ### Behavioral Profile
 <!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- **Organizado** - Persona organizada
+- **Motivación** - Con gran motivación
+- **Strengths:** Adaptable, Trabajo en equipo, Fomento de compañerismo, Capacidad de asesorar, Capacidad de coordinación, Toma de decisiones, Gestión del cambio, Comunicación, Creatividad, Gestión de equipos, Gestión de proyectos, Gestión del tiempo.
+- **Growth areas:** Ninguna especificada
+- **Thrives in:** Entornos que coincidan con sus valores y expectativas, donde pueda aportar valor y seguir desarrollándose profesionalmente.
 
 ### What Excites You
 <!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Aportar valor y desarrollarse profesionalmente en una compañía que coincida con mis valores y expectativas.
+- Adaptarse a cualquier circunstancia y dar siempre lo mejor en cualquier proyecto, trabajando en equipo.
 
 ### Target Sectors
 <!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- Administración / Oficina: Todas las empresas
+- Hostelería / Turismo: Todas las empresas
+- Dirección / Gerencia: Todas las empresas
 
 ### Deal-breakers
 <!-- Hard constraints on job search. Language requirements are handled separately and
 automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Salario mínimo neto mensual de 650000 $
+- Requiere vehículo propio
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)
